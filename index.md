@@ -8,6 +8,11 @@ title: 식단계획 - 체중감량비용감량
 
 **체중도 식비도 미리 보이는 한 주 식단 계획**
 
+<p align="center">
+<a href="https://github.com/yspp-alt/dietplan-app/releases/latest/download/dietplan.apk"><img src="assets/btn-android.svg" width="232" alt="Android 베타 APK 내려받기"></a>
+<img src="assets/btn-iphone.svg" width="232" alt="iPhone 베타 TestFlight 준비 중">
+</p>
+
 늘 먹는 걸로 한 주를 미리 짜 두면, 기록은 한 번 누르기로 끝나고 장 볼 목록까지 나오는 식단 앱입니다.
 
 다이어트가 어려운 이유 중 하나는 "그때그때 먹을 것을 고르는 일"입니다. 배고플 때 고르면 많이 먹고, 급할 때 사면 비싸게 삽니다. 식단계획은 고르는 일을 일주일에 한 번으로 줄여 줍니다.
@@ -19,6 +24,8 @@ title: 식단계획 - 체중감량비용감량
 - 숫자로 확인해야 마음이 놓이는 분
 
 ## 이렇게 활용하세요
+
+아래 화면은 iPhone 버전입니다. Android 버전은 화면 모양이 조금 다릅니다.
 
 <table>
 <tr>
@@ -83,9 +90,11 @@ title: 식단계획 - 체중감량비용감량
 
 ### Android 설치
 
-**[식단계획 APK 내려받기](https://github.com/yspp-alt/dietplan-app/releases/latest/download/dietplan.apk)**
+<p>
+<a href="https://github.com/yspp-alt/dietplan-app/releases/latest/download/dietplan.apk"><img src="assets/btn-android.svg" width="232" alt="Android 베타 APK 내려받기"></a>
+</p>
 
-1. 폰에서 위 링크를 눌러 파일을 받습니다.
+1. 폰에서 위 버튼을 눌러 파일을 받습니다.
 2. 받은 파일을 엽니다. "출처를 알 수 없는 앱" 설치를 묻으면 이 브라우저(또는 내 파일)에서의 설치를 허용합니다.
 3. Play 프로텍트 경고가 뜨면 "무시하고 설치"를 누릅니다. Play 스토어를 거치지 않은 앱이라 뜨는 안내입니다.
 4. 새 버전이 나오면 같은 링크로 받아 다시 설치합니다. 기록은 그대로 남습니다.
