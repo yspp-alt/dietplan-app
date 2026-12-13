@@ -76,10 +76,21 @@ title: 식단계획 - 체중감량비용감량
 
 ## 베타 테스트
 
-지금 지인 대상 베타 테스트를 준비하고 있습니다. iPhone과 Android(갤럭시)를 함께 준비하며, 참여 링크는 준비되면 이곳에 올립니다.
+지금 지인 대상 베타 테스트를 하고 있습니다.
 
-- iPhone: iOS 18 이상 (문장 입력은 Apple Intelligence 지원 기종)
-- Android: 준비 중
+- iPhone: iOS 18 이상 (문장 입력은 Apple Intelligence 지원 기종). TestFlight 참여 링크는 준비되면 이곳에 올립니다.
+- Android: Android 9 이상 (갤럭시 등). 아래 파일을 받아 설치합니다.
+
+### Android 설치
+
+**[식단계획 APK 내려받기](https://github.com/yspp-alt/dietplan-app/releases/latest/download/dietplan.apk)**
+
+1. 폰에서 위 링크를 눌러 파일을 받습니다.
+2. 받은 파일을 엽니다. "출처를 알 수 없는 앱" 설치를 묻으면 이 브라우저(또는 내 파일)에서의 설치를 허용합니다.
+3. Play 프로텍트 경고가 뜨면 "무시하고 설치"를 누릅니다. Play 스토어를 거치지 않은 앱이라 뜨는 안내입니다.
+4. 새 버전이 나오면 같은 링크로 받아 다시 설치합니다. 기록은 그대로 남습니다.
+
+체중과 활동량은 Health Connect로 읽습니다. 처음 열 때 접근을 허용해 주세요. 홈 화면 위젯(남은 칼로리, 다음 끼니 계획)도 쓸 수 있습니다.
 
 ## 문의
 
