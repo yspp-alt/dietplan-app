@@ -12,7 +12,7 @@ title: 식단계획 - 체중감량비용감량
 
 <p align="center">
 <a href="https://github.com/yspp-alt/dietplan-app/releases/latest/download/dietplan.apk"><img src="assets/btn-android.svg" width="232" alt="Android 베타 APK 내려받기"></a>
-<img src="assets/btn-iphone.svg" width="232" alt="iPhone 베타 TestFlight 준비 중">
+<a href="https://testflight.apple.com/join/eUMAstjm"><img src="assets/btn-iphone.svg" width="232" alt="iPhone 베타 TestFlight 참여"></a>
 </p>
 
 참여해 주시는 분께 부탁드립니다.
@@ -45,7 +45,11 @@ title: 식단계획 - 체중감량비용감량
 <p>체중과 활동량은 Health Connect로 읽습니다. 처음 열 때 접근을 허용해 주세요.</p>
 
 <p><b>iPhone</b> (iOS 18 이상)</p>
-<p>TestFlight 참여 링크는 준비되면 위 iPhone 버튼에 연결합니다. App Store에서 TestFlight 앱을 먼저 설치해 두시면 됩니다.</p>
+<ol>
+<li>App Store에서 <b>TestFlight</b> 앱을 설치합니다. Apple이 만든 베타 테스트용 앱입니다.</li>
+<li>iPhone에서 위 iPhone 버튼을 누르고, TestFlight에서 <b>수락</b>과 <b>설치</b>를 누릅니다.</li>
+<li>새 버전이 나오면 TestFlight에서 업데이트를 누릅니다. 기록은 그대로 남습니다.</li>
+</ol>
 </details>
 
 ## 이 앱을 만든 이유
