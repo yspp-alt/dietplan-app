@@ -123,3 +123,5 @@ title: 식단계획 - 체중감량비용감량
 
 - [개인정보처리방침](privacy.html)
 - plantedbystreams0103@gmail.com
+
+<p align="center"><sub>© 2026 Planted by streams. All rights reserved.</sub></p>
