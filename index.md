@@ -6,16 +6,53 @@ title: 식단계획 - 체중감량비용감량
 
 # 식단계획 - 체중감량비용감량
 
-**체중도 식비도 미리 보이는 한 주 식단 계획**
+**굶지 않고, 영양과 식비까지 맞추는 한 주 식단 계획**
+
+## 지금 베타 테스트 중입니다
 
 <p align="center">
 <a href="https://github.com/yspp-alt/dietplan-app/releases/latest/download/dietplan.apk"><img src="assets/btn-android.svg" width="232" alt="Android 베타 APK 내려받기"></a>
 <img src="assets/btn-iphone.svg" width="232" alt="iPhone 베타 TestFlight 준비 중">
 </p>
 
-늘 먹는 걸로 한 주를 미리 짜 두면, 기록은 한 번 누르기로 끝나고 장 볼 목록까지 나오는 식단 앱입니다.
+참여해 주시는 분께 부탁드립니다.
 
-다이어트가 어려운 이유 중 하나는 "그때그때 먹을 것을 고르는 일"입니다. 배고플 때 고르면 많이 먹고, 급할 때 사면 비싸게 삽니다. 식단계획은 고르는 일을 일주일에 한 번으로 줄여 줍니다.
+1. 앱을 설치하고 **2주 동안** 써 주세요.
+   - **체중**: 체중계 앱이나 건강 앱(iPhone), Health Connect(Android)에 평소처럼 기록합니다.
+   - **식단**: 먹은 끼니를 앱에 기록합니다. 계획을 짰다면 「계획대로 먹음」을 누르면 됩니다.
+2. 2주가 지나면 **설정 › 베타 리포트 보내기**를 누릅니다.
+3. **메일로 베타 리포트 보내기**를 누르면 받는 사람과 내용이 채워진 메일이 열립니다. 보내기만 누르세요.
+   음식 이름이나 체중은 들어가지 않고 기록 개수만 보내집니다.
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="assets/beta-settings.jpg" width="220" alt="설정의 베타 리포트 보내기"><br>① 설정 › 베타 리포트 보내기</td>
+<td align="center" width="33%"><img src="assets/beta-report.jpg" width="220" alt="메일로 베타 리포트 보내기 버튼"><br>② 메일로 베타 리포트 보내기</td>
+<td align="center" width="33%"><img src="assets/beta-mail.jpg" width="220" alt="작성된 메일"><br>③ 보내기</td>
+</tr>
+</table>
+
+<details>
+<summary><b>설치 방법</b> (Android / iPhone)</summary>
+
+<p><b>Android</b> (Android 9 이상, 갤럭시 등)</p>
+<ol>
+<li>폰에서 위 Android 버튼을 눌러 파일을 받습니다.</li>
+<li>받은 파일을 엽니다. "출처를 알 수 없는 앱" 설치를 묻으면 이 브라우저(또는 내 파일)에서의 설치를 허용합니다.</li>
+<li>Play 프로텍트 경고가 뜨면 "무시하고 설치"를 누릅니다. Play 스토어를 거치지 않은 앱이라 뜨는 안내입니다.</li>
+<li>새 버전이 나오면 같은 버튼으로 받아 다시 설치합니다. 기록은 그대로 남습니다.</li>
+</ol>
+<p>체중과 활동량은 Health Connect로 읽습니다. 처음 열 때 접근을 허용해 주세요.</p>
+
+<p><b>iPhone</b> (iOS 18 이상)</p>
+<p>TestFlight 참여 링크는 준비되면 위 iPhone 버튼에 연결합니다. App Store에서 TestFlight 앱을 먼저 설치해 두시면 됩니다.</p>
+</details>
+
+## 이 앱을 만든 이유
+
+다이어트는 덜 먹기만 하면 되는 일이 아니었습니다. 너무 적게 먹으면 오래 못 가고, 영양이 모자라면 몸이 버티기 어렵고, 다이어트 식품만 사다 보면 식비가 늘어납니다. 칼로리, 영양, 식비를 함께 맞춰야 오래 갈 수 있다고 생각해서 이 앱을 만들었습니다.
+
+매번 그때그때 고르면 셋을 다 챙기기 어렵습니다. 그래서 늘 먹는 음식으로 한 주를 미리 짜 둡니다. 그러면 하루 칼로리와 탄단지, 이번 주 식비가 한눈에 보입니다. 기록은 「계획대로 먹음」 한 번이면 되고, 장 볼 목록도 나옵니다.
 
 ## 이런 분께 맞습니다
 
@@ -81,26 +118,6 @@ title: 식단계획 - 체중감량비용감량
 - **문장 기록 (iPhone)** — Apple Intelligence 지원 기종에서는 "점심에 김밥 한 줄이랑 라면 반 개"처럼 문장으로 기록.
 - **홈 화면 위젯 (Android)** — 남은 칼로리, 다음 끼니 계획을 앱을 열지 않고 확인하고 「계획대로 먹음」을 누릅니다.
 - 가입·로그인 없이 바로 씁니다.
-
-## 베타 테스트
-
-지금 지인 대상 베타 테스트를 하고 있습니다.
-
-- iPhone: iOS 18 이상 (문장 입력은 Apple Intelligence 지원 기종). TestFlight 참여 링크는 준비되면 이곳에 올립니다.
-- Android: Android 9 이상 (갤럭시 등). 아래 파일을 받아 설치합니다.
-
-### Android 설치
-
-<p>
-<a href="https://github.com/yspp-alt/dietplan-app/releases/latest/download/dietplan.apk"><img src="assets/btn-android.svg" width="232" alt="Android 베타 APK 내려받기"></a>
-</p>
-
-1. 폰에서 위 버튼을 눌러 파일을 받습니다.
-2. 받은 파일을 엽니다. "출처를 알 수 없는 앱" 설치를 묻으면 이 브라우저(또는 내 파일)에서의 설치를 허용합니다.
-3. Play 프로텍트 경고가 뜨면 "무시하고 설치"를 누릅니다. Play 스토어를 거치지 않은 앱이라 뜨는 안내입니다.
-4. 새 버전이 나오면 같은 링크로 받아 다시 설치합니다. 기록은 그대로 남습니다.
-
-체중과 활동량은 Health Connect로 읽습니다. 처음 열 때 접근을 허용해 주세요. 홈 화면 위젯(남은 칼로리, 다음 끼니 계획)도 쓸 수 있습니다.
 
 ## 문의
 
