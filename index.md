@@ -15,6 +15,26 @@ title: 식단계획 - 체중감량비용감량
 <a href="https://testflight.apple.com/join/eUMAstjm"><img src="assets/btn-iphone.svg" width="232" alt="iPhone 베타 TestFlight 참여"></a>
 </p>
 
+<p align="center" id="visitors" style="color:#6B6475;font-size:0.9em"></p>
+
+<!-- 방문 통계 (GoatCounter, 쿠키 없음): 브라우저마다 처음 한 번만 센다 -->
+<script>window.goatcounter = {no_onload: true};</script>
+<script data-goatcounter="https://dietplan.goatcounter.com/count" async src="//gc.zgo.at/count.js" onload="dpCount()"></script>
+<script>
+function dpCount() {
+  var seen = null;
+  try { seen = localStorage.getItem('dp_counted'); } catch (e) {}
+  if (seen) return;
+  window.goatcounter.count({path: '/dietplan-app/'});
+  try { localStorage.setItem('dp_counted', '1'); } catch (e) {}
+}
+fetch('https://dietplan.goatcounter.com/counter/TOTAL.json')
+  .then(function (r) { return r.ok ? r.json() : null; })
+  .then(function (d) {
+    if (d && d.count) document.getElementById('visitors').textContent = '지금까지 ' + d.count + '명이 다녀갔어요';
+  }).catch(function () {});
+</script>
+
 참여해 주시는 분께 부탁드립니다.
 
 1. 앱을 설치하고 **2주 동안** 써 주세요.
