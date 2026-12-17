@@ -17,9 +17,9 @@ title: 식단계획 - 체중감량비용감량
 
 <p align="center" id="visitors" style="color:#6B6475;font-size:0.9em"></p>
 
-<!-- 방문 통계 (GoatCounter, 쿠키 없음): 브라우저마다 처음 한 번만 센다 -->
+<!-- 방문 통계 (GoatCounter, 쿠키 없음): 브라우저마다 처음 한 번만 센다. 스크립트는 외부 서버 대신 저장소 사본(2026-12-17, ISC 라이선스)을 쓴다 -->
 <script>window.goatcounter = {no_onload: true};</script>
-<script data-goatcounter="https://dietplan.goatcounter.com/count" async src="//gc.zgo.at/count.js" onload="dpCount()"></script>
+<script data-goatcounter="https://dietplan.goatcounter.com/count" async src="assets/goatcounter-count.js" onload="dpCount()"></script>
 <script>
 function dpCount() {
   var seen = null;
@@ -62,6 +62,8 @@ fetch('https://dietplan.goatcounter.com/counter/TOTAL.json')
 <li>Play 프로텍트 경고가 뜨면 "무시하고 설치"를 누릅니다. Play 스토어를 거치지 않은 앱이라 뜨는 안내입니다.</li>
 <li>새 버전이 나오면 같은 버튼으로 받아 다시 설치합니다. 기록은 그대로 남습니다.</li>
 </ol>
+<p>받은 파일이 진짜인지 확인하고 싶으면 파일 지문(SHA-256)을 비교해 보세요. 현재 버전(0.1, 빌드 2)의 지문은 다음과 같습니다.<br>
+<code style="word-break:break-all">342f2cd908448c9fd903511a2701a3f917223d69a16bf7d83735b2a1d0de5f04</code></p>
 <p>체중과 활동량은 Health Connect로 읽습니다. 처음 열 때 접근을 허용해 주세요.</p>
 
 <p><b>iPhone</b> (iOS 18 이상)</p>
