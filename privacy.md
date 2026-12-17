@@ -42,4 +42,14 @@
 
 ## 6. 문의
 
-개발자 연락처: plantedbystreams0103@gmail.com
+개발자 연락처: <a class="mail" href="#" data-u="3010smaertsybdetnalp" data-d="moc.liamg">메일 주소는 자바스크립트를 켜면 보입니다</a>
+
+<!-- 메일 주소 보호: 주소를 거꾸로 나눠 두고 브라우저에서만 조립한다 (봇 수집 방지) -->
+<script>
+document.querySelectorAll('a.mail').forEach(function (a) {
+  var r = function (s) { return s.split('').reverse().join(''); };
+  var addr = r(a.dataset.u) + '\u0040' + r(a.dataset.d);
+  a.textContent = addr;
+  a.href = 'mailto:' + addr;
+});
+</script>
